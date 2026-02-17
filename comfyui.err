@@ -1,0 +1,58 @@
+Checkpoint files will always be loaded safely.
+Found comfy_kitchen backend cuda: {'available': False, 'disabled': True, 'unavailable_reason': 'CUDA not available on this system', 'capabilities': []}
+Found comfy_kitchen backend eager: {'available': True, 'disabled': False, 'unavailable_reason': None, 'capabilities': ['apply_rope', 'apply_rope1', 'dequantize_nvfp4', 'dequantize_per_tensor_fp8', 'quantize_nvfp4', 'quantize_per_tensor_fp8', 'scaled_mm_nvfp4']}
+Found comfy_kitchen backend triton: {'available': False, 'disabled': True, 'unavailable_reason': "ImportError: No module named 'triton'", 'capabilities': []}
+Total VRAM 16127 MB, total RAM 16127 MB
+pytorch version: 2.10.0+cpu
+Set vram state to: DISABLED
+Device: cpu
+Using sub quadratic optimization for attention, if you have memory or speed issues try using: --use-split-cross-attention
+Python version: 3.12.2 (tags/v3.12.2:6abddd9, Feb  6 2024, 21:26:36) [MSC v.1937 64 bit (AMD64)]
+ComfyUI version: 0.12.3
+****** User settings have been changed to be stored on the server instead of browser storage. ******
+****** For multi-user setups add the --multi-user CLI argument to enable multiple user profiles. ******
+ComfyUI frontend version: 1.38.13
+[Prompt Server] web root: D:\python-embed\Lib\site-packages\comfyui_frontend_package\static
+
+Import times for custom nodes:
+   0.0 seconds: D:\workspace\ComfyUI\custom_nodes\websocket_image_save.py
+
+Context impl SQLiteImpl.
+Will assume non-transactional DDL.
+Context impl SQLiteImpl.
+Will assume non-transactional DDL.
+Running upgrade  -> 0001_assets, Initial assets schema
+Revision ID: 0001_assets
+Revises: None
+Create Date: 2025-12-10 00:00:00
+Database upgraded from None to 0001_assets
+Assets scan(roots=['models']) completed in 0.136s (created=15, skipped_existing=0, orphans_pruned=0, total_seen=15)
+Starting server
+
+To see the GUI go to: http://127.0.0.1:8188
+got prompt
+Using split attention in VAE
+Using split attention in VAE
+VAE load device: cpu, offload device: cpu, dtype: torch.float32
+Found quantization metadata version 1
+Detected mixed precision quantization
+Using mixed precision operations
+model weight dtype torch.float32, manual cast: torch.float32
+model_type FLOW
+Found quantization metadata version 1
+Using MixedPrecisionOps for text encoder
+Requested to load WanTEModel
+loaded completely;  6419.48 MB loaded, full load: True
+CLIP/text encoder model load device: cpu, offload device: cpu, current: cpu, dtype: torch.float16
+Interrupting prompt a1bc7bf8-f2d7-4a93-8a12-02760d9e05e5
+Processing interrupted
+Prompt executed in 127.42 seconds
+got prompt
+unexpected audio encoder: ['lm_head.bias', 'lm_head.weight']
+Requested to load Wav2Vec2Model
+loaded completely;  617.65 MB loaded, full load: True
+Requested to load WanVAE
+loaded completely;  484.06 MB loaded, full load: True
+Requested to load WAN22_S2V
+loaded completely;  15818.95 MB loaded, full load: True
+  0%|          | 0/6 [00:00<?, ?it/s] 17%|#6        | 1/6 [2:00:39<10:03:17, 7239.56s/it]
